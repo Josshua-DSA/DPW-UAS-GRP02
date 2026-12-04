@@ -1,0 +1,67 @@
+{
+  "group_id": "GRP-02",
+  "dataset_id": "DS-GRP-02",
+  "dataset_path": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-02\\GRP-02_DS-GRP-02.csv",
+  "dataset_raw_sha256_before": "2adfbd5a58f85a59fa139ee5ecb5d4a260d4ab745c6b0b70091498f5dc73b5df",
+  "dataset_raw_sha256_after": "2adfbd5a58f85a59fa139ee5ecb5d4a260d4ab745c6b0b70091498f5dc73b5df",
+  "dataset_canonical_sha256_before": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "dataset_canonical_sha256_after": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "dataset_immutability_verified": true,
+  "generation_seed": 202602,
+  "reference_time": "2026-11-23T20:00:00Z",
+  "reference_time_basis": "derived_from_dataset_date(2026-11-23T20:00:00Z)",
+  "execution_mode": "validation",
+  "planned_runs": 6,
+  "completed_runs": 6,
+  "failed_runs_count": 0,
+  "failed_runs": [],
+  "overall_status": "COMPLETED",
+  "runs": [
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R03",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_03"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R04",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R05",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_05"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R01",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_01"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R02",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_02"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R03",
+      "status": "COMPLETED",
+      "run_dir": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_03"
+    }
+  ],
+  "export_files": {
+    "experiment_results_json": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\experiment_results.json",
+    "experiment_summary_csv": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\experiment_summary.csv"
+  }
+}

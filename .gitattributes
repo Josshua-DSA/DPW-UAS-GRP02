@@ -1,0 +1,4 @@
+# Keep checksum-locked files LF on Windows checkouts.
+UAS-DATA-QUALITY/config/uas_locked_matrix.json text eol=lf
+experiments/configs/experiment_matrix.json text eol=lf
+UAS-DATA-QUALITY/01-ENVIRONMENT/generated/GRP-02/GRP-02_DS-GRP-02.csv text eol=lf
