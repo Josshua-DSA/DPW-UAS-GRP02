@@ -1,0 +1,134 @@
+{
+  "batch_id": "FS-BATCH-GRP-02-SCN-E3-CONS-R01",
+  "output_namespace": "experiments/fullstack/GRP-02/SCN-E3-CONS/run_01",
+  "dag_id": "campusflow_canteen_e2e_dag",
+  "dag_run_id": "fs_GRP-02_SCN-E3-CONS_r01_20261204T030454",
+  "airflow_state": "success",
+  "airflow_duration_seconds": 267.31,
+  "task_instances": {
+    "init_pipeline_run": {
+      "state": "success",
+      "duration": 26.09431,
+      "try_number": 1
+    },
+    "extract_batch_sources": {
+      "state": "success",
+      "duration": 1.576894,
+      "try_number": 1
+    },
+    "consume_streaming_events": {
+      "state": "success",
+      "duration": 1.469409,
+      "try_number": 1
+    },
+    "validate_data_contract": {
+      "state": "success",
+      "duration": 0.648365,
+      "try_number": 1
+    },
+    "branch_validation_decision": {
+      "state": "success",
+      "duration": 0.444254,
+      "try_number": 1
+    },
+    "stage_and_write_raw_data": {
+      "state": "success",
+      "duration": 0.451624,
+      "try_number": 1
+    },
+    "run_spark_transformations": {
+      "state": "success",
+      "duration": 191.655854,
+      "try_number": 1
+    },
+    "execute_dbt_models": {
+      "state": "success",
+      "duration": 14.698208,
+      "try_number": 1
+    },
+    "run_data_quality_checks": {
+      "state": "success",
+      "duration": 11.469904,
+      "try_number": 1
+    },
+    "publish_pipeline_metrics": {
+      "state": "success",
+      "duration": 1.017517,
+      "try_number": 1
+    },
+    "pipeline_success": {
+      "state": "success",
+      "duration": 0.0,
+      "try_number": 1
+    },
+    "reject_invalid_data": {
+      "state": "skipped",
+      "duration": null,
+      "try_number": 0
+    },
+    "send_validation_webhook_alert": {
+      "state": "skipped",
+      "duration": 0.0,
+      "try_number": 0
+    }
+  },
+  "minio_paths": {
+    "input": "s3://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/input/FS-BATCH-GRP-02-SCN-E3-CONS-R01_input.json",
+    "valid": "s3://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/raw/validated/FS-BATCH-GRP-02-SCN-E3-CONS-R01_valid.json",
+    "quarantine": "s3://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/quarantine/invalid_transactions/FS-BATCH-GRP-02-SCN-E3-CONS-R01_quarantined.json",
+    "metrics": "s3://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/metrics/FS-BATCH-GRP-02-SCN-E3-CONS-R01_metrics.json",
+    "bronze_delta": "s3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions",
+    "silver_delta": "s3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/silver_canteen_transactions"
+  },
+  "latest_bronze_commit": "experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions/_delta_log/00000000000000000000.json",
+  "latest_silver_commit": "experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/silver_canteen_transactions/_delta_log/00000000000000000000.json",
+  "spark_steps": [
+    {
+      "step": "ingest_to_bronze",
+      "returncode": 0,
+      "output_tail": "======================================================================\n CampusFlow — PySpark Job: Ingest To Bronze (Delta Lake)\n======================================================================\n Input Path     : s3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/raw/validated/FS-BATCH-GRP-02-SCN-E3-CONS-R01_valid.json\n Batch ID       : FS-BATCH-GRP-02-SCN-E3-CONS-R01\n Source Channel : None\n Input Format   : json\n Output Path    : s3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions\n======================================================================\n\n[Step 1/4] Checking Delta Bronze idempotency...\n Batch ID has not been ingested. Proceeding with raw data read...\n\n[Step 2/4] Reading validated input data...\n Successfully loaded 500 records from 's3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/raw/validated/FS-BATCH-GRP-02-SCN-E3-CONS-R01_valid.json'.\n\n[Step 3/4] Aligning canonical schema and enriching audit metadata...\n\n[Step 4/4] Appending 500 records to Delta Bronze table at 's3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/bronze_canteen_transactions'...\n Ingestion append committed successfully.\n Current total rows in Delta Bronze: 500\n======================================================================\n JOB COMPLETED: ingest_to_bronze.py finished successfully (0)\n======================================================================"
+    },
+    {
+      "step": "transform_to_silver",
+      "returncode": 0,
+      "output_tail": "[Step 2/5] Filtering out failed transactions (payment_status != 'FAILED')...\n Filtered out 15 FAILED transactions. Retained 485 valid transactions.\n\n[Step 3/5] Normalizing data types and deriving partition date...\n\n[Step 4/5] Performing deterministic deduplication on transaction_id...\n Deduplication result: 469 distinct transactions (16 duplicate versions eliminated).\n\n[Step 5/5] Merging into Delta Silver table at 's3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/silver_canteen_transactions'...\n Delta Silver table does not exist. Initializing partitioned Delta table...\n Initial Delta Silver table created successfully.\n\n======================================================================\n SUMMARY METRICS — TRANSFORM TO SILVER\n======================================================================\n Total Input Bronze Rows    : 500\n Filtered FAILED Rows       : 15\n Candidate Rows for Silver  : 485\n Duplicate Rows Eliminated  : 16\n Distinct Transactions      : 469\n Total Rows in Silver Table : 469\n Latest Silver Version      : 0 (WRITE)\n======================================================================\n JOB COMPLETED: transform_to_silver.py finished successfully (0)\n======================================================================"
+    },
+    {
+      "step": "load_silver_to_warehouse",
+      "returncode": 0,
+      "output_tail": "===========================================================================\n CampusFlow — PySpark Job: Load Silver to PostgreSQL Warehouse Staging\n===========================================================================\n Silver Source Path : s3a://campusflow/experiments/fullstack/GRP-02/SCN-E3-CONS/run_01/delta/silver_canteen_transactions\n Target Table       : staging.stg_canteen_transactions\n Target Warehouse   : postgres:5432/warehouse_exp_db\n===========================================================================\n\n[1/4] Successfully read Delta Silver table. Source rows: 469\n\n[2/4] Writing 469 records to temporary staging table 'staging.stg_tmp_FS_BATCH_GRP_02_SCN_E3_CONS_R01' via JDBC...\n[3/4] Successfully staged data into 'staging.stg_tmp_FS_BATCH_GRP_02_SCN_E3_CONS_R01'. Executing idempotent UPSERT into 'staging.stg_canteen_transactions'...\nTruncated isolated experiment staging table staging.stg_canteen_transactions in warehouse_exp_db.\n\n[4/4] Idempotent UPSERT Completed Successfully!\n===========================================================================\n EXECUTION METRICS SUMMARY:\n   Source Silver Rows Read : 469\n   Rows Staged             : 469\n   Target Rows Before Load : 0\n   Target Rows After Load  : 469\n   Net New Rows Inserted   : 469\n   Execution Status        : SUCCESS (0)\n==========================================================================="
+    }
+  ],
+  "dbt_test_evidence": {
+    "batch_id": "FS-BATCH-GRP-02-SCN-E3-CONS-R01",
+    "db_name": "warehouse_exp_db",
+    "returncode": 0,
+    "summary": {
+      "total": 57,
+      "pass": 57,
+      "fail": 0,
+      "error": 0,
+      "warn": 0,
+      "skipped": 0,
+      "failed_nodes": []
+    },
+    "stdout_tail": "\u001b[0m03:09:09  44 of 57 PASS relationships_fct_canteen_transactions_stall_key__stall_key__ref_dim_canteen_stalls_  [\u001b[32mPASS\u001b[0m in 0.29s]\n\u001b[0m03:09:09  48 of 57 START test unique_dim_canteen_stalls_canteen_stall_id ................. [RUN]\n\u001b[0m03:09:09  45 of 57 PASS relationships_fct_canteen_transactions_student_key__student_key__ref_dim_students_  [\u001b[32mPASS\u001b[0m in 0.31s]\n\u001b[0m03:09:09  49 of 57 START test unique_dim_canteen_stalls_stall_key ........................ [RUN]\n\u001b[0m03:09:09  46 of 57 PASS source_not_null_staging_stg_canteen_transactions_transaction_id .. [\u001b[32mPASS\u001b[0m in 0.31s]\n\u001b[0m03:09:09  50 of 57 START test unique_dim_date_date_key ................................... [RUN]\n\u001b[0m03:09:09  47 of 57 PASS source_unique_staging_stg_canteen_transactions_transaction_id .... [\u001b[32mPASS\u001b[0m in 0.38s]\n\u001b[0m03:09:09  51 of 57 START test unique_dim_payment_methods_payment_method_code ............. [RUN]\n\u001b[0m03:09:09  48 of 57 PASS unique_dim_canteen_stalls_canteen_stall_id ....................... [\u001b[32mPASS\u001b[0m in 0.36s]\n\u001b[0m03:09:09  52 of 57 START test unique_dim_payment_methods_payment_method_key .............. [RUN]\n\u001b[0m03:09:09  49 of 57 PASS unique_dim_canteen_stalls_stall_key .............................. [\u001b[32mPASS\u001b[0m in 0.33s]\n\u001b[0m03:09:09  53 of 57 START test unique_dim_students_student_id ............................. [RUN]\n\u001b[0m03:09:09  50 of 57 PASS unique_dim_date_date_key ......................................... [\u001b[32mPASS\u001b[0m in 0.29s]\n\u001b[0m03:09:09  54 of 57 START test unique_dim_students_student_key ............................ [RUN]\n\u001b[0m03:09:09  51 of 57 PASS unique_dim_payment_methods_payment_method_code ................... [\u001b[32mPASS\u001b[0m in 0.26s]\n\u001b[0m03:09:09  55 of 57 START test unique_fct_canteen_transactions_transaction_id ............. [RUN]\n\u001b[0m03:09:09  52 of 57 PASS unique_dim_payment_methods_payment_method_key .................... [\u001b[32mPASS\u001b[0m in 0.19s]\n\u001b[0m03:09:10  56 of 57 START test unique_fct_canteen_transactions_transaction_key ............ [RUN]\n\u001b[0m03:09:10  53 of 57 PASS unique_dim_students_student_id ................................... [\u001b[32mPASS\u001b[0m in 0.26s]\n\u001b[0m03:09:10  57 of 57 START test unique_stg_transactions_transaction_id ..................... [RUN]\n\u001b[0m03:09:10  54 of 57 PASS unique_dim_students_student_key .................................. [\u001b[32mPASS\u001b[0m in 0.30s]\n\u001b[0m03:09:10  55 of 57 PASS unique_fct_canteen_transactions_transaction_id ................... [\u001b[32mPASS\u001b[0m in 0.26s]\n\u001b[0m03:09:10  56 of 57 PASS unique_fct_canteen_transactions_transaction_key .................. [\u001b[32mPASS\u001b[0m in 0.28s]\n\u001b[0m03:09:10  57 of 57 PASS unique_stg_transactions_transaction_id ........................... [\u001b[32mPASS\u001b[0m in 0.12s]\n\u001b[0m03:09:10  \n\u001b[0m03:09:10  Finished running 57 data tests in 0 hours 0 minutes and 4.87 seconds (4.87s).\n\u001b[0m03:09:10  \n\u001b[0m03:09:10  \u001b[32mCompleted successfully\u001b[0m\n\u001b[0m03:09:10  \n\u001b[0m03:09:10  Done. PASS=57 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=57"
+  },
+  "webhook_alert_evidence": null,
+  "postgres_experiment_db": {
+    "db_name": "warehouse_exp_db",
+    "staging_total_rows": 469,
+    "staging_batch_rows": 469,
+    "gold_fct_rows": 469,
+    "gold_distinct_txn_ids": 469,
+    "gold_agg_rows": 5
+  },
+  "postgres_production_db_verified_unchanged": {
+    "db_name": "warehouse_db",
+    "staging_total_rows": 189,
+    "staging_batch_rows": null,
+    "gold_fct_rows": 189,
+    "gold_distinct_txn_ids": 189,
+    "gold_agg_rows": 10
+  }
+}
