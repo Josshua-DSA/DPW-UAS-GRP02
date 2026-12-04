@@ -1,0 +1,831 @@
+{
+  "group_id": "GRP-02",
+  "dataset_id": "DS-GRP-02",
+  "dataset_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "group_validation_status": "VALID_COMPLETE",
+  "expected_runs_count": 25,
+  "valid_runs_count": 25,
+  "excluded_runs_count": 0,
+  "missing_runs_count": 0,
+  "excluded_runs": [],
+  "missing_runs": [],
+  "source_files": [
+    "experiments/results/GRP-02/experiment_results.json",
+    "experiments/results/GRP-02/experiment_summary.csv",
+    "experiments/results/GRP-02/group_execution_summary.json"
+  ],
+  "checksum_consistent": true,
+  "std_convention": "sample_std_ddof_1",
+  "scenario_statistics": {
+    "SCN-E0-BASE": {
+      "scenario_code": "E0",
+      "valid_runs_count": 5,
+      "expected_runs_count": 5,
+      "data_quality_observations": {
+        "completeness_rate": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "content_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "eq7_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "omission_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "valid_output_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "post_quarantine_purity": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "sla_breach_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        }
+      },
+      "validator_performance_metrics": {
+        "precision": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "recall": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "f1_score": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "confusion_matrix_accuracy": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "specificity_tnr": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "false_positive_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "detection_rate": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "quarantine_rate_percent": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "processing_duration_seconds": {
+          "count": 5,
+          "mean": 0.004048,
+          "std": 4.1e-05,
+          "min": 0.004007,
+          "max": 0.004102,
+          "median": 0.004039,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "per_record_latency_ms": {
+          "count": 5,
+          "mean": 0.008096,
+          "std": 8.2e-05,
+          "min": 0.008014,
+          "max": 0.008204,
+          "median": 0.008078,
+          "std_convention": "sample_std_ddof_1"
+        }
+      }
+    },
+    "SCN-E1-ACC": {
+      "scenario_code": "E1",
+      "valid_runs_count": 5,
+      "expected_runs_count": 5,
+      "data_quality_observations": {
+        "completeness_rate": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "content_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "eq7_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "omission_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "valid_output_ratio": {
+          "count": 5,
+          "mean": 0.9116,
+          "std": 0.007537,
+          "min": 0.904,
+          "max": 0.92,
+          "median": 0.912,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "post_quarantine_purity": {
+          "count": 5,
+          "mean": 0.932477,
+          "std": 0.00771,
+          "min": 0.923913,
+          "max": 0.940265,
+          "median": 0.932018,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "sla_breach_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        }
+      },
+      "validator_performance_metrics": {
+        "precision": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "recall": {
+          "count": 5,
+          "mean": 0.58934,
+          "std": 0.050246,
+          "min": 0.5333,
+          "max": 0.64,
+          "median": 0.5867,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "f1_score": {
+          "count": 5,
+          "mean": 0.7406,
+          "std": 0.039831,
+          "min": 0.6956,
+          "max": 0.7805,
+          "median": 0.7395,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "confusion_matrix_accuracy": {
+          "count": 5,
+          "mean": 0.9384,
+          "std": 0.007537,
+          "min": 0.93,
+          "max": 0.946,
+          "median": 0.938,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "specificity_tnr": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "false_positive_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "detection_rate": {
+          "count": 5,
+          "mean": 0.58934,
+          "std": 0.050246,
+          "min": 0.5333,
+          "max": 0.64,
+          "median": 0.5867,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "quarantine_rate_percent": {
+          "count": 5,
+          "mean": 8.84,
+          "std": 0.753658,
+          "min": 8.0,
+          "max": 9.6,
+          "median": 8.8,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "processing_duration_seconds": {
+          "count": 5,
+          "mean": 0.007763,
+          "std": 0.003685,
+          "min": 0.004137,
+          "max": 0.012694,
+          "median": 0.008028,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "per_record_latency_ms": {
+          "count": 5,
+          "mean": 0.015527,
+          "std": 0.007371,
+          "min": 0.008274,
+          "max": 0.025388,
+          "median": 0.016056,
+          "std_convention": "sample_std_ddof_1"
+        }
+      }
+    },
+    "SCN-E2-COMP": {
+      "scenario_code": "E2",
+      "valid_runs_count": 5,
+      "expected_runs_count": 5,
+      "data_quality_observations": {
+        "completeness_rate": {
+          "count": 5,
+          "mean": 0.95,
+          "std": 0.005477,
+          "min": 0.944,
+          "max": 0.958,
+          "median": 0.95,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "content_completeness_ratio": {
+          "count": 5,
+          "mean": 0.894761,
+          "std": 0.005148,
+          "min": 0.887265,
+          "max": 0.900424,
+          "median": 0.894737,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "eq7_completeness_ratio": {
+          "count": 5,
+          "mean": 0.85,
+          "std": 0.0,
+          "min": 0.85,
+          "max": 0.85,
+          "median": 0.85,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "omission_count": {
+          "count": 5,
+          "mean": 25.0,
+          "std": 2.738613,
+          "min": 21.0,
+          "max": 28.0,
+          "median": 25.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "valid_output_ratio": {
+          "count": 5,
+          "mean": 0.894761,
+          "std": 0.005148,
+          "min": 0.887265,
+          "max": 0.900424,
+          "median": 0.894737,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "post_quarantine_purity": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "sla_breach_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        }
+      },
+      "validator_performance_metrics": {
+        "precision": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "recall": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "f1_score": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "confusion_matrix_accuracy": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "specificity_tnr": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "false_positive_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "detection_rate": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "quarantine_rate_percent": {
+          "count": 5,
+          "mean": 10.52394,
+          "std": 0.514819,
+          "min": 9.9576,
+          "max": 11.2735,
+          "median": 10.5263,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "processing_duration_seconds": {
+          "count": 5,
+          "mean": 0.007774,
+          "std": 0.000958,
+          "min": 0.006877,
+          "max": 0.009102,
+          "median": 0.007692,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "per_record_latency_ms": {
+          "count": 5,
+          "mean": 0.016365,
+          "std": 0.002012,
+          "min": 0.014452,
+          "max": 0.019243,
+          "median": 0.016194,
+          "std_convention": "sample_std_ddof_1"
+        }
+      }
+    },
+    "SCN-E3-CONS": {
+      "scenario_code": "E3",
+      "valid_runs_count": 5,
+      "expected_runs_count": 5,
+      "data_quality_observations": {
+        "completeness_rate": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "content_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "eq7_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "omission_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "valid_output_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "post_quarantine_purity": {
+          "count": 5,
+          "mean": 0.85,
+          "std": 0.0,
+          "min": 0.85,
+          "max": 0.85,
+          "median": 0.85,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "sla_breach_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        }
+      },
+      "validator_performance_metrics": {
+        "precision": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "recall": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "f1_score": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "confusion_matrix_accuracy": {
+          "count": 5,
+          "mean": 0.85,
+          "std": 0.0,
+          "min": 0.85,
+          "max": 0.85,
+          "median": 0.85,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "specificity_tnr": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "false_positive_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "detection_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "quarantine_rate_percent": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "processing_duration_seconds": {
+          "count": 5,
+          "mean": 0.007396,
+          "std": 0.000385,
+          "min": 0.007009,
+          "max": 0.007801,
+          "median": 0.007367,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "per_record_latency_ms": {
+          "count": 5,
+          "mean": 0.014792,
+          "std": 0.00077,
+          "min": 0.014018,
+          "max": 0.015602,
+          "median": 0.014734,
+          "std_convention": "sample_std_ddof_1"
+        }
+      }
+    },
+    "SCN-E4-TIME": {
+      "scenario_code": "E4",
+      "valid_runs_count": 5,
+      "expected_runs_count": 5,
+      "data_quality_observations": {
+        "completeness_rate": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "content_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "eq7_completeness_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "omission_count": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "valid_output_ratio": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "post_quarantine_purity": {
+          "count": 5,
+          "mean": 0.85,
+          "std": 0.0,
+          "min": 0.85,
+          "max": 0.85,
+          "median": 0.85,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "sla_breach_count": {
+          "count": 5,
+          "mean": 75.0,
+          "std": 0.0,
+          "min": 75.0,
+          "max": 75.0,
+          "median": 75.0,
+          "std_convention": "sample_std_ddof_1"
+        }
+      },
+      "validator_performance_metrics": {
+        "precision": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "recall": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "f1_score": {
+          "count": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null,
+          "median": null,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "confusion_matrix_accuracy": {
+          "count": 5,
+          "mean": 0.85,
+          "std": 0.0,
+          "min": 0.85,
+          "max": 0.85,
+          "median": 0.85,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "specificity_tnr": {
+          "count": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "false_positive_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "detection_rate": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "quarantine_rate_percent": {
+          "count": 5,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "processing_duration_seconds": {
+          "count": 5,
+          "mean": 0.006795,
+          "std": 0.000139,
+          "min": 0.006683,
+          "max": 0.007037,
+          "median": 0.006758,
+          "std_convention": "sample_std_ddof_1"
+        },
+        "per_record_latency_ms": {
+          "count": 5,
+          "mean": 0.01359,
+          "std": 0.000279,
+          "min": 0.013366,
+          "max": 0.014074,
+          "median": 0.013516,
+          "std_convention": "sample_std_ddof_1"
+        }
+      }
+    }
+  }
+}

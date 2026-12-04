@@ -1,0 +1,300 @@
+{
+  "group_id": "GRP-02",
+  "dataset_id": "DS-GRP-02",
+  "source_dataset_checksum": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "source_experiment_result_files": [
+    "experiments/results/GRP-02/experiment_results.json",
+    "experiments/results/GRP-02/experiment_summary.csv",
+    "experiments/results/GRP-02/group_execution_summary.json"
+  ],
+  "included_runs_count": 25,
+  "excluded_runs_count": 0,
+  "exclusion_reasons": [],
+  "missing_runs_count": 0,
+  "missing_runs": [],
+  "formula_version": "peixoto2025-v1",
+  "configuration_checksum": "52cda3cbb7281e4a0cdc0c1dd69e1b65d4ab260340d2019b3862bdae2375350e",
+  "config_approval_status": "PENDING_LECTURER_APPROVAL",
+  "wqs_status": "BLOCKED_PENDING_LECTURER_APPROVAL",
+  "lwqs_status": "NOT_AVAILABLE",
+  "qsd_status": "NOT_AVAILABLE",
+  "generation_timestamp": "2026-12-04T09:43:22Z",
+  "software_version": "campusflow-uas-task8.4.3",
+  "generated_outputs": {
+    "statistical_summary_json": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/statistical_summary.json",
+    "scenario_statistics_csv": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/scenario_statistics.csv",
+    "quality_score_results_json": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/quality_score_results.json",
+    "quality_score_summary_csv": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/quality_score_summary.csv",
+    "visualizations": {
+      "figures_dir": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures",
+      "generated_charts": {
+        "scenario_comparison": {
+          "png": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/scenario_comparison.png",
+          "json": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/scenario_comparison_data.json",
+          "csv": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/scenario_comparison_data.csv"
+        },
+        "repetition_variation": {
+          "png": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/repetition_variation.png",
+          "json": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/repetition_variation_data.json",
+          "csv": "UAS-DATA-QUALITY/07-QUALITY-SCORE/GRP-02/figures/repetition_variation_data.csv"
+        }
+      },
+      "skipped_charts": {
+        "wqs_comparison": "Dimension weights (w_a, w_c / 4-dim) and CampusFlow accuracy numerator adaptation require explicit lecturer approval.",
+        "longitudinal_trend": "Repeatability runs (run_01..run_05) and experimental scenarios (E0..E4) are not chronological historical time blocks; additionally weights, historical_window_m, and decay_parameter_beta are PENDING_LECTURER_APPROVAL."
+      }
+    }
+  },
+  "run_traceability": [
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E0-BASE-R01",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_01/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_01/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_01/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E0-BASE-R02",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_02/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_02/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_02/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E0-BASE-R03",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_03/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_03/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_03/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E0-BASE-R04",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_04/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_04/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_04/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E0-BASE-R05",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_05/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_05/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E0-BASE/run_05/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R01",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_01/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_01/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_01/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R02",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_02/ground_truth_manifest.json",
+      "valid_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_02/valid_output.json",
+      "quarantine_output": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/member_M1/results/GRP-02/SCN-E1-ACC/run_02/quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R03",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_03\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_03\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R04",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E1-ACC-R05",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_05\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_05\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_05\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R01",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_01\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_01\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_01\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R02",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_02\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_02\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_02\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R03",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_03\\ground_truth_manifest.json",
+      "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_03\\valid_output.json",
+      "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E2-COMP\\run_03\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R04",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_04\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_04\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_04\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E2-COMP",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E2-COMP-R05",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_05\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_05\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E2-COMP\\run_05\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E3-CONS",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E3-CONS-R01",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_01\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_01\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_01\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E3-CONS",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E3-CONS-R02",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_02\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_02\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_02\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E3-CONS",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E3-CONS-R03",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_03\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_03\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_03\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E3-CONS",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E3-CONS-R04",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_04\\ground_truth_manifest.json",
+      "valid_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_04\\valid_output.json",
+      "quarantine_output": "D:\\ARFI\\Kuliah\\Semester 5\\Data Processing Workflow\\Praktikum\\DPW-UAS-GRP02\\member_M3\\results\\GRP-02\\SCN-E3-CONS\\run_04\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E3-CONS",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E3-CONS-R05",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E3-CONS\\run_05\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E3-CONS\\run_05\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E3-CONS\\run_05\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E4-TIME",
+      "run_number": 1,
+      "batch_id": "BATCH-GRP-02-SCN-E4-TIME-R01",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_01\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_01\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_01\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E4-TIME",
+      "run_number": 2,
+      "batch_id": "BATCH-GRP-02-SCN-E4-TIME-R02",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_02\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_02\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_02\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E4-TIME",
+      "run_number": 3,
+      "batch_id": "BATCH-GRP-02-SCN-E4-TIME-R03",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_03\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_03\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_03\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E4-TIME",
+      "run_number": 4,
+      "batch_id": "BATCH-GRP-02-SCN-E4-TIME-R04",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_04\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_04\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_04\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    },
+    {
+      "scenario_id": "SCN-E4-TIME",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-02-SCN-E4-TIME-R05",
+      "input_checksum_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+      "ground_truth_manifest": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_05\\ground_truth_manifest.json",
+      "valid_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_05\\valid_output.json",
+      "quarantine_output": "D:\\kuliah\\kuliah semester 5\\Praktikum data precessing workflow\\UAS\\DPW-UAS-GRP02\\member_M4\\results\\GRP-02\\SCN-E4-TIME\\run_05\\quarantine_output.json",
+      "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_results.json"
+    }
+  ]
+}

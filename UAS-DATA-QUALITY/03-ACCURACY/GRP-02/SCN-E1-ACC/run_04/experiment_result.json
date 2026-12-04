@@ -55,8 +55,8 @@
     "injected_dataset": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\injected_dataset.json",
     "valid_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\valid_output.json",
     "quarantine_output": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\quarantine_output.json",
-    "result_json": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\SCN-E1-ACC\\run_04\\experiment_result.json",
-    "summary_csv": "C:\\SEMESTER 5\\Praktikum Data Processing Workflow\\DPW-UAS-GRP02\\member_M2\\results\\GRP-02\\experiment_summary.csv"
+    "result_json": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/SCN-E1-ACC/run_04/experiment_result.json",
+    "summary_csv": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02/experiment_summary.csv"
   },
   "input_records": 500,
   "valid_records": 452,

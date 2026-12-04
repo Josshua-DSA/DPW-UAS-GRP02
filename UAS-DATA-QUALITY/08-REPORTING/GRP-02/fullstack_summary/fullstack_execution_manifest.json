@@ -1,0 +1,53 @@
+{
+  "group_id": "GRP-02",
+  "consolidated_at_utc": "2026-12-04T09:43:21Z",
+  "dataset_id": "DS-GRP-02",
+  "dataset_checksum": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "experiment_matrix_checksum": "cf06ec774f41582a7cc9f186455bd1dd7b91741fc2bcf469f2a59f803a0f0f69",
+  "validation_runs_count": 25,
+  "fullstack_runs_count": 5,
+  "total_runs_count": 30,
+  "modes_strictly_separated_in_statistics": true,
+  "operators": [
+    {
+      "member_id": "M1",
+      "machine_ids": [
+        "HOST-3f108104dc"
+      ],
+      "validation_runs": 7,
+      "fullstack_runs": 2
+    },
+    {
+      "member_id": "M2",
+      "machine_ids": [
+        "HOST-e204e4f222"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M3",
+      "machine_ids": [
+        "HOST-70cbcf681f"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M4",
+      "machine_ids": [
+        "HOST-fbed4dda22"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    }
+  ],
+  "validation_output_dir": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results/GRP-02",
+  "fullstack_output_dir": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/experiments/results_fullstack/GRP-02",
+  "artifact_checksums": {
+    "validation_experiment_results_json": "60d27cf8ccae401fe7e21e29e65ed2297e4a84adb2de2bd3d536447c8c678237",
+    "validation_experiment_summary_csv": "9ed48d62827fc03725dcd186c4acbb2c5460f2070784defd26899cb2ce50d012",
+    "fullstack_experiment_results_json": "20e0d51cdb57d21df16104bd9a22a04f924d4bde833e416a7e3dc8f05e06f3f3",
+    "fullstack_run_summary_csv": "8f1ab9c236f391f2fc20010f90b07757fc73da592efd8b8088bc8d7f53f18ca2"
+  }
+}
