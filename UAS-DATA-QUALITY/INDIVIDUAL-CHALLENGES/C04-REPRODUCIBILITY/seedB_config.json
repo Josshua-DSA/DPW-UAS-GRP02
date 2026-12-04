@@ -1,0 +1,30 @@
+{
+  "_comment": "Konfigurasi kelompok GRP-02. Field target_records dan uas_locked_matrix.json terkunci oleh dosen.",
+  "group_id": "GRP-02",
+  "members": [
+    {
+      "nim": "3324600011",
+      "name": "Joshua Remedial Syeba"
+    },
+    {
+      "nim": "3324600002",
+      "name": "Muhammad Ikhwan Fitoriqillah"
+    },
+    {
+      "nim": "3324600019",
+      "name": "Arfi Adi Nugroho"
+    },
+    {
+      "nim": "3324600029",
+      "name": "Muhammad Zidan Akmal Nur Rochman"
+    }
+  ],
+  "dataset_id": "DS-GRP-02",
+  "group_date": "2026-11-23",
+  "target_records": 500,
+  "generation_seed": 202702,
+  "seed_policy_note": "generation_seed hanya digunakan untuk membangkitkan Dataset B dan terpisah dari fault_injection_seed pada E0-E4.",
+  "source_channels": [
+    "CSV_BATCH"
+  ]
+}
