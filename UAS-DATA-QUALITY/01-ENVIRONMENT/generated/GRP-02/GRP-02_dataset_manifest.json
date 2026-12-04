@@ -1,0 +1,22 @@
+{
+  "group_id": "GRP-02",
+  "dataset_id": "DS-GRP-02",
+  "generation_timestamp": "2026-12-04T02:07:10Z",
+  "generator_name": "1. Data Source & Ingestion/scripts/generate_csv.py",
+  "generator_version": "canonical-v2-seeded",
+  "generation_seed": 202602,
+  "record_count": 500,
+  "unique_transaction_ids": 500,
+  "source_channels": [
+    "CSV_BATCH"
+  ],
+  "generation_parameters": {
+    "date": "2026-11-23",
+    "records": 500,
+    "seed": 202602
+  },
+  "raw_file_sha256": "2adfbd5a58f85a59fa139ee5ecb5d4a260d4ab745c6b0b70091498f5dc73b5df",
+  "canonical_records_sha256": "64f60603d3528d6eb8b1f75ae38c53bbd17936529445111b190e5e2fe1838380",
+  "reproducibility_status": "DETERMINISTIC_SEEDED",
+  "file_path": "/home/josjiez/Documents/TASK/PENS-EEPIS/SDT A Semester 5 2026/Data Prepocessing Workflow/DPW-UAS-GRP02/UAS-DATA-QUALITY/01-ENVIRONMENT/generated/GRP-02/GRP-02_DS-GRP-02.csv"
+}
